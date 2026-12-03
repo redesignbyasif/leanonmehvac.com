@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Lean On Me HVAC logo mark">
+  <circle cx="64" cy="64" r="60" fill="#0A1A2F"/>
+  <circle cx="64" cy="64" r="60" fill="none" stroke="#1E88E5" stroke-width="3" opacity="0.55"/>
+  <!-- House outline -->
+  <path d="M30 61 L64 31 L98 61 L98 105 L30 105 Z" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <!-- Door -->
+  <path d="M55 105 L55 82 a9 9 0 0 1 18 0 L73 105 Z" fill="#FFFFFF"/>
+  <!-- Snowflake (cooling) -->
+  <g transform="translate(47,64)" stroke="#38A1F0" stroke-width="2.4" stroke-linecap="round" fill="none">
+    <line x1="0" y1="-12" x2="0" y2="12"/>
+    <line x1="-10.4" y1="-6" x2="10.4" y2="6"/>
+    <line x1="-10.4" y1="6" x2="10.4" y2="-6"/>
+    <path d="M0 -12 L-3 -15 M0 -12 L3 -15 M0 12 L-3 15 M0 12 L3 15"/>
+    <path d="M-10.4 -6 L-13.6 -7 M-10.4 -6 L-10 -9.5 M10.4 6 L13.6 7 M10.4 6 L10 9.5"/>
+    <path d="M-10.4 6 L-13.6 7 M-10.4 6 L-10 9.5 M10.4 -6 L13.6 -7 M10.4 -6 L10 -9.5"/>
+  </g>
+  <!-- Flame (heating) -->
+  <g transform="translate(81,70)">
+    <path d="M0 -15 C 8 -6 10 3 2 9 C 6 5 4 -2 0 -2 C -4 -2 -7 5 -2 9 C -10 2 -8 -7 0 -15 Z" fill="#F4631E"/>
+    <path d="M0 -6 C 4 -1 4 4 0 7 C -4 4 -3 -1 0 -6 Z" fill="#FF8A3D"/>
+  </g>
+</svg>
