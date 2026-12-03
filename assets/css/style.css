@@ -102,7 +102,8 @@ button{font:inherit;cursor:pointer;border:0;background:none}
 }
 .header-inner{display:flex;align-items:center;justify-content:space-between;width:100%}
 .brand{display:inline-flex;align-items:center;gap:11px}
-.brand-mark{width:44px;height:44px;flex:none;filter:drop-shadow(0 4px 10px rgba(0,0,0,.25))}
+.brand-logo{display:block;width:auto;height:60px;max-width:100%;object-fit:contain}
+.footer-brand .brand-logo{height:120px}
 .brand-text{display:flex;flex-direction:column;line-height:1.05}
 .brand-name{font-family:var(--font-head);font-weight:900;font-size:1.02rem;letter-spacing:.02em;color:#fff;transition:color .3s}
 .brand-sub{font-family:var(--font-head);font-weight:700;font-size:.66rem;letter-spacing:.16em;color:var(--blue-300);transition:color .3s}

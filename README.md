@@ -22,7 +22,7 @@ in search results.
 │   ├── css/style.css
 │   ├── js/script.js
 │   ├── images/        (hero, about, work photography)
-│   └── logo/logo.svg  (recreated brand mark: house + snowflake + flame)
+│   └── logo/          (user-supplied logo with transparent background)
 ├── README.md
 └── .nojekyll
 ```
@@ -34,9 +34,8 @@ floating call button + back-to-top.
 
 ## Notes on assets
 - The demo palette is a visual approximation; original brand color codes could not be verified.
-- The original logo could not be fetched from the live CDN inside this environment, so the
-  brand mark (house + snowflake + flame, per the original logo) was approximated as
-  an SVG and the wordmark is rendered with brand typography.
+- The header and footer use the original logo supplied by the user, with the background
+  removed. The supplied image is low-resolution and its lower tagline is cropped.
 - Photography was generated to match the brand and depicts HVAC work; workers wear a
   "LEAN ON ME HVAC" uniform patch. These are AI-generated illustrations, not actual photographs of the owner or customer projects.
 - The service area should be confirmed directly with the business; it is not inferred from the phone area code.
