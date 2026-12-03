@@ -21,6 +21,7 @@
     if (!mobileMenu) return;
     mobileMenu.classList.remove("open");
     mobileMenu.setAttribute("aria-hidden", "true");
+    mobileMenu.inert = true;
     if (navToggle) {
       navToggle.setAttribute("aria-expanded", "false");
       navToggle.setAttribute("aria-label", "Open menu");
@@ -31,6 +32,7 @@
     if (!mobileMenu) return;
     mobileMenu.classList.add("open");
     mobileMenu.setAttribute("aria-hidden", "false");
+    mobileMenu.inert = false;
     if (navToggle) {
       navToggle.setAttribute("aria-expanded", "true");
       navToggle.setAttribute("aria-label", "Close menu");
@@ -51,7 +53,7 @@
   }
   // Reset menu state if resized up to desktop
   window.addEventListener("resize", function () {
-    if (window.innerWidth >= 768) closeMenu();
+    if (window.innerWidth >= 1100) closeMenu();
   });
   // Close on Escape
   document.addEventListener("keydown", function (e) {
